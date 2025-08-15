@@ -68,13 +68,9 @@ body {
   padding: 1.2rem 2rem;
 }
 
-.shareSectionActive {
+.hide {
   display: none;
 }
-
-/* .shareSectionInactive {
-  display: none;
-} */
 
 /* ----------------------------------------------- */
 
@@ -171,7 +167,6 @@ strong {
     overflow: visible;
   }
 
-
   .contentSection {
     padding: 2.3rem 2.3rem 0;
     border-radius: 0 10px 0 0;
@@ -205,7 +200,6 @@ strong {
   }
 
   .shareSectionActive {
-    display: block;
     position: absolute;
     z-index: 10;
     bottom: 100%;
@@ -221,12 +215,19 @@ strong {
   }
 
   .shareSectionActive::after {
-  content: "";
-  position: absolute;
-  top: 100%; 
-  left: 50%; 
-  transform: translateX(-50%);
-  width: 0;
-  height: 0;
-  border: 10px solid transparent;
-  border-top-color: var(--blue-700);
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-top-color: var(--blue-700);
+  }
+
+  .iconClicked {
+    background-color: var(--blue-500);
+    fill: var(--blue-100);
+  }
+}
